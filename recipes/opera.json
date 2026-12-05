@@ -1,10 +1,10 @@
 {
   "title": "Opéra classique",
-  "description": "Opéra composé de trois couches de biscuit Joconde, de sirop au café, de crème au beurre au café, de ganache au chocolat et d'un glaçage fin au chocolat.",
+  "description": "Opéra composé de trois couches de biscuit Joconde, de sirop au café, de crème au beurre au café, de ganache au chocolat et d'un glaçage brillant au chocolat.",
   "servings": "8 à 10 parts",
   "pan_size": "20 x 20 cm",
   "total_time": {
-    "preparation": "environ 2 h 15",
+    "preparation": "environ 2 h 30",
     "resting": "4 à 6 h"
   },
   "ingredients": {
@@ -18,7 +18,7 @@
       { "ingredient": "Beurre", "quantity": "20 g" }
     ],
     "coffee_syrup": [
-      { "ingredient": "Eau", "amount": 50, "unit": "g", "kind": "water" },
+      { "ingredient": "Eau", "amount": 100, "unit": "g", "kind": "water" },
       { "ingredient": "Sucre", "quantity": "50 g" },
       { "ingredient": "Café soluble", "quantity": "5 g" }
     ],
@@ -36,33 +36,40 @@
       { "ingredient": "Crème entière 35 %", "amount": 100, "unit": "g", "kind": "cream" }
     ],
     "glaze": [
-      { "ingredient": "Chocolat", "quantity": "100 g" },
-      { "ingredient": "Huile neutre", "amount": 10, "unit": "g", "kind": "oil" }
+      { "ingredient": "Chocolat noir 60 à 70 %", "quantity": "100 g" },
+      { "ingredient": "Crème entière 35 %", "amount": 100, "unit": "g", "kind": "cream" },
+      { "ingredient": "Miel", "quantity": "15 g" },
+      { "ingredient": "Beurre", "quantity": "10 g" }
     ]
   },
   "steps": [
     {
       "title": "1. Préparer le biscuit Joconde",
       "before": [
-        "Préchauffer le four à 200 °C en chaleur tournante.",
-        "Préparer une plaque d'environ 30 x 40 cm avec du papier cuisson.",
+        "Ne pas préchauffer le four tout de suite : le préchauffage se lance après l'incorporation de la farine.",
+        "Placer la grille au milieu du four (gradin du milieu).",
+        "Découper une seule feuille de papier cuisson à la taille exacte de la plaque (environ 30 x 40 cm), sans plis ni bords repliés.",
+        "Si le rouleau est trop étroit, faire chevaucher deux feuilles sur environ 5 cm.",
+        "Pour que le papier ne glisse pas, déposer quelques petits points de beurre mou sur la plaque (aux 4 coins et sous la zone de chevauchement) et presser le papier dessus.",
+        "Avec deux feuilles, étaler la pâte en partant de la feuille du dessus vers celle du dessous, pour que la spatule ne soulève jamais le bord.",
         "Le biscuit doit être étalé finement, sur environ 5 à 7 mm d'épaisseur.",
-        "Le beurre fondu devra être tiède et non brûlant avant son incorporation."
+        "Le beurre sera fondu au dernier moment, juste avant de l'incorporer : fondu trop tôt, il refige en morceaux."
       ],
       "instructions": [
-        "Faire fondre le beurre (20 g) puis le laisser tiédir.",
         "Mélanger la poudre d'amandes (100 g) et le sucre glace (100 g).",
         "Ajouter les œufs entiers ({{150 g egg}}).",
-        "Fouetter [[environ 5 minutes]] jusqu'à obtenir un mélange clair, mousseux et nettement plus volumineux.",
+        "Fouetter au batteur électrique, vitesse maximale, [[10 à 15 minutes]] jusqu'au ruban : le mélange est très clair, a au moins doublé de volume et retombe du fouet en un ruban qui reste visible quelques secondes à la surface.",
         "Tamiser la farine ({{30 g flour}}) au-dessus du mélange.",
         "Incorporer délicatement la farine à la spatule.",
+        "Lancer le préchauffage du four à 200 °C en chaleur tournante, grille au milieu.",
         "Monter les blancs d'œufs ({{90 g white}}) en neige.",
         "Lorsqu'ils commencent à mousser, ajouter progressivement le sucre semoule (20 g).",
         "Continuer à fouetter jusqu'à obtenir des blancs souples mais suffisamment fermes.",
+        "Faire fondre le beurre (20 g) maintenant, au micro-ondes par tranches de [[10 secondes]] ou à feu doux : il doit être liquide et tiède, pas brûlant.",
         "Incorporer les blancs en 2 ou 3 fois avec une spatule, délicatement.",
-        "Ajouter le beurre fondu tiède et l'incorporer doucement.",
+        "Prélever une grosse cuillerée de pâte, la mélanger au beurre fondu, puis reverser ce mélange dans la pâte et l'incorporer doucement.",
         "Étaler immédiatement la pâte sur la plaque en une couche régulière de 5 à 7 mm.",
-        "Cuire [[8 à 10 minutes]] à 200 °C en chaleur tournante."
+        "Cuire [[8 à 10 minutes]] à 200 °C en chaleur tournante, grille au milieu du four."
       ],
       "doneness": "Le biscuit doit être légèrement doré, souple au toucher et cuit sans être sec."
     },
@@ -85,15 +92,14 @@
     {
       "title": "3. Préparer le sirop au café",
       "before": [
-        "Le sirop doit rester liquide et ne doit surtout pas être réduit jusqu'à devenir un caramel."
+        "Le sirop d'imbibage doit rester liquide comme un café sucré : il ne faut pas le faire bouillir, sinon l'eau s'évapore et il devient épais et collant.",
+        "Le café soluble se dissout mal dans un sirop chaud et épais : il faut le mélanger au sucre à sec avant d'ajouter l'eau."
       ],
       "instructions": [
-        "Mettre l'eau ({{50 g water}}) et le sucre (50 g) dans une petite casserole.",
-        "Porter à ébullition.",
-        "Laisser bouillir [[environ 1 minute]].",
-        "Retirer du feu.",
-        "Ajouter le café soluble (5 g).",
-        "Mélanger jusqu'à dissolution complète.",
+        "Mélanger à sec le sucre (50 g) et le café soluble (5 g) dans une petite casserole.",
+        "Ajouter l'eau ({{100 g water}}).",
+        "Chauffer à feu moyen en remuant au fouet, juste jusqu'aux premiers frémissements ([[environ 2 minutes]]) : le sucre et le café doivent être entièrement dissous.",
+        "Retirer du feu sans laisser bouillir.",
         "Laisser refroidir."
       ]
     },
@@ -112,7 +118,7 @@
     {
       "title": "5. Préparer la crème au beurre au café",
       "before": [
-        "Sortir le beurre suffisamment à l'avance afin qu'il soit souple, autour de 20 à 22 °C, mais pas fondu.",
+        "Sortir le beurre doux (200 g) du réfrigérateur environ [[1 heure]] à l'avance afin qu'il soit pommade, autour de 20 à 22 °C, mais pas fondu.",
         "Préparer un saladier suffisamment grand pour pouvoir fouetter sans que le fouet soit constamment contre les parois.",
         "Sans thermomètre, le sirop devra être contrôlé avec le test de la goutte dans l'eau froide.",
         "Le sirop doit rester clair : il ne faut pas chercher une coloration caramel."
@@ -131,9 +137,9 @@
         "Verser le sirop en filet extrêmement fin sur le côté du mélange, et non directement au milieu du fouet.",
         "Faire couler le sirop dans la zone où les jaunes sont entraînés par le fouet afin qu'il soit immédiatement incorporé.",
         "Continuer à fouetter sans interruption.",
-        "Fouetter jusqu'à ce que le mélange refroidisse et épaississe.",
+        "Fouetter au batteur électrique, vitesse maximale, [[10 à 15 minutes]] jusqu'à ce que le mélange soit complètement refroidi (le fond du saladier n'est plus tiède au toucher), très clair, épais et environ triplé de volume.",
         "Ajouter progressivement le beurre souple (200 g) en continuant à fouetter.",
-        "Fouetter jusqu'à obtenir une crème lisse et homogène.",
+        "Fouetter [[3 à 5 minutes]] jusqu'à obtenir une crème lisse, légère et homogène.",
         "Ajouter progressivement la pâte de café concentrée.",
         "Fouetter jusqu'à obtenir une crème au beurre parfaitement homogène."
       ],
@@ -222,24 +228,27 @@
       ]
     },
     {
-      "title": "10. Préparer le glaçage au chocolat",
+      "title": "10. Préparer le glaçage brillant au chocolat",
       "before": [
-        "Le gâteau doit être très froid avant le glaçage afin que le chocolat fige rapidement au contact de la surface.",
+        "Le gâteau doit être très froid avant le glaçage afin que le glaçage fige rapidement au contact de la surface.",
         "Pour faciliter le glaçage et éviter d'arracher la crème au beurre, placer le gâteau [[20 à 30 minutes]] au congélateur juste avant le glaçage si possible.",
-        "Le glaçage doit être fluide mais pas brûlant.",
-        "Ce glaçage contient moins d'huile que la version précédente afin d'obtenir une couche qui se raffermit davantage au froid."
+        "Ce glaçage est une ganache fluide : la crème et le miel lui donnent un aspect brillant et une texture tendre, alors qu'un glaçage chocolat + huile fige dur et mat au froid.",
+        "Mélanger à la spatule sans jamais fouetter : les bulles d'air ternissent la surface.",
+        "Le glaçage se verse autour de 35 °C : sans thermomètre, il doit être à peine tiède sur le poignet et napper le dos d'une cuillère."
       ],
       "instructions": [
-        "Faire fondre doucement le chocolat (100 g).",
-        "Ajouter l'huile neutre ({{10 g oil}}).",
-        "Mélanger jusqu'à obtenir un glaçage parfaitement homogène.",
-        "Laisser légèrement redescendre en température : il doit rester fluide mais ne doit pas être chaud au point de ramollir la crème au beurre.",
+        "Hacher finement le chocolat noir (100 g) et le mettre dans un bol avec le miel (15 g).",
+        "Chauffer la crème 35 % ({{100 g cream}}) jusqu'au frémissement.",
+        "Verser la crème chaude sur le chocolat.",
+        "Attendre [[environ 1 minute]].",
+        "Mélanger doucement au centre avec une spatule en petits cercles, sans fouetter, jusqu'à obtenir un mélange lisse et brillant.",
+        "Ajouter le beurre (10 g) en petits morceaux et mélanger jusqu'à ce qu'il soit fondu.",
+        "Laisser redescendre à environ 35 °C, soit à peine tiède ([[environ 10 minutes]]), en remuant doucement de temps en temps.",
         "Sortir le gâteau très froid.",
         "Verser le glaçage au centre du gâteau.",
         "Incliner doucement le gâteau dans différentes directions afin de faire couler le glaçage vers les bords.",
         "Utiliser la spatule le moins possible.",
         "Si nécessaire, pousser très légèrement le glaçage vers une zone non couverte avec la spatule, sans racler la crème au beurre.",
-        "Éviter de tartiner vigoureusement le glaçage avec la spatule : cela peut arracher la crème au beurre située dessous.",
         "Remettre immédiatement au réfrigérateur."
       ]
     },
@@ -257,7 +266,7 @@
       "title": "12. Découpe",
       "before": [
         "Utiliser un grand couteau bien droit et bien aiguisé.",
-        "Le glaçage doit être froid et ferme."
+        "Le glaçage doit être froid et pris."
       ],
       "instructions": [
         "Tremper la lame dans de l'eau très chaude.",
