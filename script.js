@@ -1018,6 +1018,78 @@ function createInfoBox(
 
 const TIMER_PATTERN = /\[\[(.+?)\]\]/g;
 
+/*
+ * Niveau de grille dans le four : <<grille 3>> ou, pour deux
+ * plaques, <<grille 2,4>>. Les gradins sont comptés de 1 (en bas)
+ * à 5 (en haut). Affiche une petite icône de four à 5 gradins,
+ * le ou les gradins à utiliser dans la couleur du texte, les
+ * autres en gris.
+ */
+const RACK_PATTERN = /<<grille ([1-5](?:,[1-5])*)>>/g;
+
+const RICH_TEXT_PATTERN =
+    new RegExp(`${TIMER_PATTERN.source}|${RACK_PATTERN.source}`, "g");
+
+const RACK_COUNT = 5;
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+
+function createRackIcon(spec) {
+
+    const levels =
+        spec.split(",").map(Number);
+
+    const svg =
+        document.createElementNS(SVG_NS, "svg");
+
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("class", "rack-icon");
+    svg.setAttribute("role", "img");
+
+    const description = levels.length > 1
+        ? `Grilles aux gradins ${levels.join(" et ")} sur ${RACK_COUNT}, en partant du bas`
+        : `Grille au gradin ${levels[0]} sur ${RACK_COUNT}, en partant du bas`;
+
+    svg.setAttribute("aria-label", description);
+
+    const title =
+        document.createElementNS(SVG_NS, "title");
+
+    title.textContent = description;
+    svg.appendChild(title);
+
+    const body =
+        document.createElementNS(SVG_NS, "rect");
+
+    body.setAttribute("x", "2");
+    body.setAttribute("y", "2");
+    body.setAttribute("width", "20");
+    body.setAttribute("height", "20");
+    body.setAttribute("rx", "2.5");
+    body.setAttribute("class", "rack-icon-body");
+    svg.appendChild(body);
+
+    for (let level = 1; level <= RACK_COUNT; level++) {
+
+        const y = 20 - level * 3;
+
+        const bar =
+            document.createElementNS(SVG_NS, "line");
+
+        bar.setAttribute("x1", "5.5");
+        bar.setAttribute("x2", "18.5");
+        bar.setAttribute("y1", String(y));
+        bar.setAttribute("y2", String(y));
+        bar.setAttribute(
+            "class",
+            levels.includes(level) ? "rack-icon-bar is-active" : "rack-icon-bar"
+        );
+        svg.appendChild(bar);
+    }
+
+    return svg;
+}
+
 const ALARM_MAX_DURATION = 2 * 60 * 1000;
 
 const timers = new Map();
@@ -1100,13 +1172,20 @@ function renderRichText(text, keyPrefix = "", stepTitle = "") {
     let lastIndex = 0;
     let timerIndex = 0;
 
-    for (const match of text.matchAll(TIMER_PATTERN)) {
+    for (const match of text.matchAll(RICH_TEXT_PATTERN)) {
 
         fragment.appendChild(
             document.createTextNode(
                 renderText(text.slice(lastIndex, match.index))
             )
         );
+
+        lastIndex = match.index + match[0].length;
+
+        if (match[2]) {
+            fragment.appendChild(createRackIcon(match[2]));
+            continue;
+        }
 
         const label = renderText(match[1]);
         const seconds = parseDuration(match[1]);
@@ -1124,7 +1203,6 @@ function renderRichText(text, keyPrefix = "", stepTitle = "") {
             fragment.appendChild(document.createTextNode(label));
         }
 
-        lastIndex = match.index + match[0].length;
         timerIndex++;
     }
 

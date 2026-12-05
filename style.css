@@ -1503,6 +1503,34 @@ body.settings-open {
    MINUTEURS
    ========================================================= */
 
+/* Icône du niveau de grille dans le four */
+.rack-icon {
+    display: inline-block;
+    width: 1.7em;
+    height: 1.7em;
+    margin: 0 0.15em;
+    vertical-align: -0.45em;
+}
+
+.rack-icon-body {
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 1.5;
+}
+
+.rack-icon-bar {
+    stroke: var(--muted);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    opacity: 0.75;
+}
+
+.rack-icon-bar.is-active {
+    stroke: var(--text);
+    stroke-width: 2.4;
+    opacity: 1;
+}
+
 .timer {
     display: inline-flex;
     flex-wrap: wrap;

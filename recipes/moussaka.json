@@ -54,13 +54,13 @@
     {
       "title": "2. Rôtir les aubergines",
       "before": [
-        "Préchauffer le four à 220 °C en chaleur tournante.",
+        "Préchauffer le four à 220 °C en chaleur tournante, grille au milieu <<grille 3>>.",
         "La cuisson au four remplace la friture traditionnelle : plus légère, tout en gardant les tranches fondantes."
       ],
       "instructions": [
         "Disposer les tranches d'aubergine sur une plaque recouverte de papier cuisson.",
         "Badigeonner d'huile d'olive (5 cuillères à soupe) des deux côtés.",
-        "Enfourner [[20 minutes]] à 220 °C en chaleur tournante, en retournant les tranches à mi-cuisson.",
+        "Enfourner [[20 minutes]] à 220 °C en chaleur tournante, grille au milieu <<grille 3>>, en retournant les tranches à mi-cuisson.",
         "Réserver."
       ],
       "doneness": "Les tranches doivent être dorées et souples, sans être desséchées.",
@@ -133,7 +133,7 @@
     {
       "title": "7. Cuire au four",
       "instructions": [
-        "Enfourner [[45 à 50 minutes]] à 180 °C en chaleur statique, jusqu'à ce que le dessus soit doré et que les bords bouillonnent légèrement."
+        "Enfourner [[45 à 50 minutes]] à 180 °C en chaleur statique, grille au milieu <<grille 3>>, jusqu'à ce que le dessus soit doré et que les bords bouillonnent légèrement."
       ],
       "doneness": "Le dessus doit être bien doré et légèrement gratiné, la pointe d'un couteau doit s'enfoncer facilement dans les pommes de terre."
     },

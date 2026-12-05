@@ -18,7 +18,7 @@
       { "ingredient": "Beurre", "quantity": "20 g" }
     ],
     "coffee_syrup": [
-      { "ingredient": "Eau", "amount": 100, "unit": "g", "kind": "water" },
+      { "ingredient": "Eau", "amount": 50, "unit": "g", "kind": "water" },
       { "ingredient": "Sucre", "quantity": "50 g" },
       { "ingredient": "Café soluble", "quantity": "5 g" }
     ],
@@ -47,7 +47,7 @@
       "title": "1. Préparer le biscuit Joconde",
       "before": [
         "Ne pas préchauffer le four tout de suite : le préchauffage se lance après l'incorporation de la farine.",
-        "Placer la grille au milieu du four (gradin du milieu).",
+        "Placer la grille au milieu du four <<grille 3>>.",
         "Découper une seule feuille de papier cuisson à la taille exacte de la plaque (environ 30 x 40 cm), sans plis ni bords repliés.",
         "Si le rouleau est trop étroit, faire chevaucher deux feuilles sur environ 5 cm.",
         "Pour que le papier ne glisse pas, déposer quelques petits points de beurre mou sur la plaque (aux 4 coins et sous la zone de chevauchement) et presser le papier dessus.",
@@ -58,10 +58,10 @@
       "instructions": [
         "Mélanger la poudre d'amandes (100 g) et le sucre glace (100 g).",
         "Ajouter les œufs entiers ({{150 g egg}}).",
-        "Fouetter au batteur électrique, vitesse maximale, [[10 à 15 minutes]] jusqu'au ruban : le mélange est très clair, a au moins doublé de volume et retombe du fouet en un ruban qui reste visible quelques secondes à la surface.",
+        "Fouetter au batteur électrique, vitesse maximale, [[15 minutes]] jusqu'au ruban : le mélange est très clair, a au moins doublé de volume et retombe du fouet en un ruban qui reste visible quelques secondes à la surface.",
         "Tamiser la farine ({{30 g flour}}) au-dessus du mélange.",
         "Incorporer délicatement la farine à la spatule.",
-        "Lancer le préchauffage du four à 200 °C en chaleur tournante, grille au milieu.",
+        "Lancer le préchauffage du four à 200 °C en chaleur tournante, grille au milieu <<grille 3>>.",
         "Monter les blancs d'œufs ({{90 g white}}) en neige.",
         "Lorsqu'ils commencent à mousser, ajouter progressivement le sucre semoule (20 g).",
         "Continuer à fouetter jusqu'à obtenir des blancs souples mais suffisamment fermes.",
@@ -69,7 +69,7 @@
         "Incorporer les blancs en 2 ou 3 fois avec une spatule, délicatement.",
         "Prélever une grosse cuillerée de pâte, la mélanger au beurre fondu, puis reverser ce mélange dans la pâte et l'incorporer doucement.",
         "Étaler immédiatement la pâte sur la plaque en une couche régulière de 5 à 7 mm.",
-        "Cuire [[8 à 10 minutes]] à 200 °C en chaleur tournante, grille au milieu du four."
+        "Cuire [[8 à 10 minutes]] à 200 °C en chaleur tournante, grille au milieu <<grille 3>>."
       ],
       "doneness": "Le biscuit doit être légèrement doré, souple au toucher et cuit sans être sec."
     },
@@ -92,13 +92,13 @@
     {
       "title": "3. Préparer le sirop au café",
       "before": [
-        "Le sirop d'imbibage doit rester liquide comme un café sucré : il ne faut pas le faire bouillir, sinon l'eau s'évapore et il devient épais et collant.",
-        "Le café soluble se dissout mal dans un sirop chaud et épais : il faut le mélanger au sucre à sec avant d'ajouter l'eau."
+        "Le sirop doit rester liquide : il ne faut pas le faire bouillir longtemps, sinon l'eau s'évapore.",
+        "Le café soluble versé dans un sirop chaud forme des grumeaux : sa surface colle immédiatement et l'intérieur reste sec. Il faut donc le mélanger au sucre à sec, puis le dissoudre dans l'eau froide, avant de chauffer. Ne pas rajouter d'eau pour faire partir les grumeaux."
       ],
       "instructions": [
         "Mélanger à sec le sucre (50 g) et le café soluble (5 g) dans une petite casserole.",
-        "Ajouter l'eau ({{100 g water}}).",
-        "Chauffer à feu moyen en remuant au fouet, juste jusqu'aux premiers frémissements ([[environ 2 minutes]]) : le sucre et le café doivent être entièrement dissous.",
+        "Ajouter l'eau froide ({{50 g water}}) et fouetter à froid [[environ 1 minute]], jusqu'à ce qu'il ne reste plus aucun grain de café ni grumeau.",
+        "Chauffer à feu moyen en remuant, juste jusqu'aux premiers frémissements ([[environ 2 minutes]]) : le sucre doit être entièrement dissous.",
         "Retirer du feu sans laisser bouillir.",
         "Laisser refroidir."
       ]
@@ -137,7 +137,7 @@
         "Verser le sirop en filet extrêmement fin sur le côté du mélange, et non directement au milieu du fouet.",
         "Faire couler le sirop dans la zone où les jaunes sont entraînés par le fouet afin qu'il soit immédiatement incorporé.",
         "Continuer à fouetter sans interruption.",
-        "Fouetter au batteur électrique, vitesse maximale, [[10 à 15 minutes]] jusqu'à ce que le mélange soit complètement refroidi (le fond du saladier n'est plus tiède au toucher), très clair, épais et environ triplé de volume.",
+        "Fouetter au batteur électrique, vitesse maximale, [[15 minutes]] jusqu'à ce que le mélange soit complètement refroidi (le fond du saladier n'est plus tiède au toucher), très clair, épais et environ triplé de volume.",
         "Ajouter progressivement le beurre souple (200 g) en continuant à fouetter.",
         "Fouetter [[3 à 5 minutes]] jusqu'à obtenir une crème lisse, légère et homogène.",
         "Ajouter progressivement la pâte de café concentrée.",

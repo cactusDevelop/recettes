@@ -77,12 +77,12 @@
     {
       "title": "6. Cuire les financiers",
       "before": [
-        "Préchauffer le four à 210 °C en chaleur tournante.",
+        "Préchauffer le four à 210 °C en chaleur tournante, grille au milieu <<grille 3>>.",
         "Beurrer les moules à financiers, même s'ils sont antiadhésifs."
       ],
       "instructions": [
         "Remplir les moules aux trois quarts à l'aide d'une poche à douille ou d'une cuillère.",
-        "Enfourner et cuire [[4 minutes]] à 210 °C en chaleur tournante.",
+        "Enfourner et cuire [[4 minutes]] à 210 °C en chaleur tournante, grille au milieu <<grille 3>>.",
         "Baisser le four à 180 °C, toujours en chaleur tournante, sans ouvrir la porte et poursuivre la cuisson [[8 à 10 minutes]]."
       ],
       "doneness": "Les bords doivent être dorés et le centre moelleux, qui reprend sa forme sous le doigt sans être liquide."

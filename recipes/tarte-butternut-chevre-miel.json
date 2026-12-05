@@ -53,14 +53,14 @@
     {
       "title": "2. Rôtir la butternut",
       "before": [
-        "Préchauffer le four à 200 °C en chaleur tournante.",
+        "Préchauffer le four à 200 °C en chaleur tournante, grille au milieu <<grille 3>>.",
         "Rôtir la courge plutôt que la cuire à l'eau : elle perd son eau, se concentre en goût et ne détrempe pas la pâte. Elle cuit pendant le repos de la pâte."
       ],
       "instructions": [
         "Éplucher la butternut, retirer les graines et la couper en cubes de 1,5 cm (600 g).",
         "Sur une plaque couverte de papier cuisson, mélanger les cubes avec l'huile d'olive (1 cuillère à soupe), la moitié du thym, du sel et du poivre.",
         "Les étaler en une seule couche, sans qu'ils se chevauchent.",
-        "Enfourner [[25 minutes]] à 200 °C en chaleur tournante, en les retournant à mi-cuisson.",
+        "Enfourner [[25 minutes]] à 200 °C en chaleur tournante, grille au milieu <<grille 3>>, en les retournant à mi-cuisson.",
         "Sortir la plaque et baisser le four à 180 °C en chaleur statique (sole et voûte) pour la suite."
       ],
       "doneness": "Les cubes doivent être tendres à cœur (la pointe d'un couteau entre sans résistance) et légèrement dorés sur les bords, sans s'écraser."
@@ -79,14 +79,14 @@
     {
       "title": "4. Foncer le moule et précuire à blanc",
       "before": [
-        "Le four doit être à 180 °C en chaleur statique (sole et voûte).",
+        "Le four doit être à 180 °C en chaleur statique (sole et voûte), grille au gradin 2 <<grille 2>> pour bien cuire le fond.",
         "La précuisson à blanc évite que le fond de tarte détrempe avec la garniture."
       ],
       "instructions": [
         "Étaler la pâte sur un plan fariné et foncer le moule beurré.",
         "Piquer le fond à la fourchette.",
         "Couvrir de papier cuisson et de billes de cuisson (ou légumes secs).",
-        "Enfourner [[15 minutes]] à 180 °C en chaleur statique.",
+        "Enfourner [[15 minutes]] à 180 °C en chaleur statique, grille au gradin 2 <<grille 2>>.",
         "Retirer les billes et le papier, poursuivre la cuisson [[5 minutes]] pour sécher légèrement le fond.",
         "Réserver."
       ],
@@ -103,7 +103,7 @@
     {
       "title": "6. Garnir et cuire",
       "before": [
-        "Le four doit être à 180 °C en chaleur statique.",
+        "Le four doit être à 180 °C en chaleur statique, grille remontée au milieu <<grille 3>> pour dorer le chèvre (le fond est déjà précuit).",
         "Le chèvre se pose sur le dessus, après l'appareil : il dore au lieu de fondre dans la crème."
       ],
       "instructions": [
@@ -112,7 +112,7 @@
         "Verser l'appareil sur la garniture.",
         "Couper la bûche de chèvre (150 g) en rondelles de 1 cm et les répartir sur la tarte.",
         "Arroser les rondelles avec la moitié du miel (1 cuillère à soupe), parsemer des noix concassées (30 g) et du reste de thym.",
-        "Enfourner [[30 à 35 minutes]] à 180 °C en chaleur statique."
+        "Enfourner [[30 à 35 minutes]] à 180 °C en chaleur statique, grille au milieu <<grille 3>>."
       ],
       "doneness": "Le chèvre doit être doré et légèrement gratiné ; le centre de la tarte doit trembloter à peine sans être liquide."
     },

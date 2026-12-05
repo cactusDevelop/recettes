@@ -77,7 +77,7 @@
     {
       "title": "5. Couvrir de pâte et enfourner",
       "before": [
-        "Préchauffer le four à 200 °C en chaleur statique.",
+        "Préchauffer le four à 200 °C en chaleur statique, grille au milieu <<grille 3>>.",
         "Laisser tiédir légèrement les pommes avant de poser la pâte."
       ],
       "instructions": [
@@ -85,7 +85,7 @@
         "Poser la pâte sur les pommes.",
         "Rentrer les bords de la pâte à l'intérieur du moule, tout autour des pommes.",
         "Piquer légèrement la surface avec une fourchette.",
-        "Enfourner [[25 à 30 minutes]] à 200 °C en chaleur statique."
+        "Enfourner [[25 à 30 minutes]] à 200 °C en chaleur statique, grille au milieu <<grille 3>>."
       ],
       "doneness": "La pâte doit être dorée et bien cuite."
     },
